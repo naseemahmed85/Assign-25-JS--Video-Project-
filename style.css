@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+}
+
+#btn {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: #00aaff;
+    color: white;
+    border: none;
+    cursor: pointer;
+} */
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: steelblue;
+}
+
+div {
+    width: 50%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 5px 5px 5px rgb(0, 0, 0, 0.54);
+}
+
+div video {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    font-size: 3rem;
+    
+}
+
+#btn {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 8px 15px;
+    margin-top: 1.3rem;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    width: 10%;
+    background-color: tomato;
+    color: white;
+    border: none;
+}
+
+#btn:hover {
+    box-shadow: 0 5px 5px 3px rgb(0, 0, 0, 0.550);
+    transition: 0.5s;
+}
+
+
+@media (max-width: 426px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #btn {
+        width: 25%;
+        transition: all ease-in-out 0.3s;
+        font-size: 1rem;
+    }
+
+    div {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
